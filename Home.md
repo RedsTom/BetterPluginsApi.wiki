@@ -1,0 +1,1 @@
+Wiki available on : https://redstom.fr/betterpluginsapi/wiki
